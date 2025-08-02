@@ -1,0 +1,8 @@
+version: 1.0.1
+files:
+  - url: ogc-tracker-gui-Setup-1.0.1.exe
+    sha512: Ap6Cqq6r36q5ljbtGrYvmDeaYeEWaoSJdg33jyb2T6wg8LgL5M8EXznZnH4NOsFiJjhzfLbivgRFbt7f9ZBJhA==
+    size: 109290881
+path: ogc-tracker-gui-Setup-1.0.1.exe
+sha512: Ap6Cqq6r36q5ljbtGrYvmDeaYeEWaoSJdg33jyb2T6wg8LgL5M8EXznZnH4NOsFiJjhzfLbivgRFbt7f9ZBJhA==
+releaseDate: '2025-08-02T10:04:36.677Z'
